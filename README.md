@@ -210,7 +210,7 @@ I'm **Mostafa Abdelhamed**, an AI & Data Science Specialist passionate about Art
 
 ## Activity Graph:
 
-![Mostafa's GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MostafaAI10&bg_color=0d1117&color=58a6ff&line=1f6feb&point=58a6ff&area=true&hide_border=true&custom_title=Contribution%20Activity)
+![Mostafa's GitHub Activity Graph](assets/activity-graph.svg)
 
 
 ![Snake Animation](https://raw.githubusercontent.com/MostafaAI10/MostafaAI10/output/github-contribution-grid-snake-dark.svg)
