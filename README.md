@@ -11,6 +11,9 @@ I'm **Mostafa Abdelhamed**, an AI & Data Science Specialist passionate about Art
 - 💼 **Open to:** Research roles, AI development, and cross-disciplinary collaborations.
 - 📫 **Reach me at:** abdelhamedmostafa190@gmail.com .
 
+## My Portfolio:
+Learn more about me: https://mostafa-abdelhamed.lovable.app/
+
 
 ## Socials:
 <table>
